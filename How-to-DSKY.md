@@ -15,7 +15,8 @@ The upper section has four modes, selected by pressing one of the buttons on the
 * TGT - displays a targeted craft's Ap and Pe as well as the relative inclination between the vessel and target.
 
 ![DSKY RNDZ](http://imageshack.com/a/img923/4306/HN2FzO.jpg)
-* RNDZ - displays rendezvous information for a targeted craft.  The top row displays the closest approach distance in meters, the middle row displays the current approach speed in m/s, and the bottom row displays relative inclination.  In addition, the middle section displays a countdown to time of closest approach.
+* RNDZ - displays rendezvous information for a targeted craft.  Valid when DSKY is in RNDZ mode and there is no maneuver scheduled.  The top row displays the closest approach distance in meters, the middle row displays the current approach speed in m/s, and the bottom row displays relative inclination.  In addition, the middle section displays a countdown to time of closest approach.
+* RNDZ-MNVR - displays post-maneuver rendezvous information for a targeted craft.  Valid when DSKY is in RNDZ mode and there is an upcoming maneuver node.  The display is effectively the same information as the RNDZ display, except that it displays the values that will result from the maneuver being completed.
 
 * MNVR - todo.
 
