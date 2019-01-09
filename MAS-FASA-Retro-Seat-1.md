@@ -1,5 +1,3 @@
-# Seat 1, Retro
-
 IVA description for the Retro Apollo Command Pod.
 
 Seat 1 is focused on normal flight operations and overall vessel control.  This crew station is focused on the first of two
