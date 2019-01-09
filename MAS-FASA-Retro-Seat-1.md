@@ -129,7 +129,7 @@ Partially visible in the picture, FDAI #2 is at the top of this column.  Control
 
 ### DSKY Panel
 
-The DSKY panel is below FDAI #2.  This instrument is described in more detail in [How to: DSKY].
+The DSKY panel is below FDAI #2.  This instrument is described in more detail in [[How to DSKY]].
 
 As a very rough guideline, the top row of buttons (ORBIT, TGTn RNDZ, MNVR) select the data displayed on the top three rows of the instrument.
 The middle row of buttons (AP, PE, AN, DN, MNVR, and LNCH) control the timer displayed on the fourth row of the instrument.  The bottom
