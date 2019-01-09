@@ -6,7 +6,7 @@ Seat 3 controls multiple tasks.
 
 This guide will start on the left side of the workstation and proceed to the right side, going from top to bottom on each column.
 
-![Seat 3](https://imageshack.com/i/pn2POj4qj)
+![Seat 3](https://imageshack.com/a/img923/6167/2POj4q.jpg)
 
 (or see [here](https://imageshack.com/i/pn2POj4qj))
 
