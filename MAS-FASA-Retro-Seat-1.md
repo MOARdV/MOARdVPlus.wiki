@@ -3,6 +3,8 @@ IVA description for the Retro Apollo Command Pod.
 Seat 1 is focused on normal flight operations and overall vessel control.  This crew station is focused on the first of two
 Flight Director / Attitude Indicator instruments (FDAI #1).
 
+[[MAS FASA Retro Seat 2]] and [[MAS FASA Retro Seat 3]] have separate pages.
+
 This guide will start on the left side of the workstation and proceed to the right side, going from top to bottom on each column.
 
 ![Seat 1](https://imageshack.com/a/img922/1323/aUlS5c.jpg)
