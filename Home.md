@@ -24,9 +24,9 @@ gameplay components in KSP.
 
 The RA-01 seats three crew.  The seat names below are based on the order of the seats when changing IVA views.
 
-* [[Seat 1, Retro]]: The left-most seat (pictured above) is primarily a flight operations seat, with one FDAI front and center,
+* [[MAS FASA Retro Seat 1]]: The left-most seat (pictured above) is primarily a flight operations seat, with one FDAI front and center,
 and a second one nearby.  SAS controls and action groups are controlled from this seat.
-* [[Seat 2, Retro]]: The right-most seat has controls for both the MechJeb autopilot and MAS's built-in (and much simplified) autopilot,
+* [[MAS FASA Retro Seat 2]]: The right-most seat has controls for both the MechJeb autopilot and MAS's built-in (and much simplified) autopilot,
 along with access to the onboard computer and the communications system.
-* [{Seat 3, Retro]]: The center seat has a number of bespoke spacecraft management controls (docking probe, docking light,
+* [[MAS FASA Retro Seat 3]]: The center seat has a number of bespoke spacecraft management controls (docking probe, docking light,
 BPC/LET jettison, CM/SM separation) and the instrumentation used for rendezvous and docking.
