@@ -91,6 +91,8 @@ An black chevron with orange edges rotates around the navball to display the ves
 Black arrows at the bottom, right, and top portray the current yaw, pitch, and roll rate, respectively, in degrees per second.
 The precision of these rate arrows can be adjusted using the RATE switch on the FDAI 1 panel.
 
+See also [[How to FDAI]].
+
 ### TIMER Repeater
 
 When a timer is active, the TIMER flag indicator will display green.  When there is less than a minute before the timer expires,
