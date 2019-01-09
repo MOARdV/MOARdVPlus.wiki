@@ -30,3 +30,12 @@ and a second one nearby.  SAS controls and action groups are controlled from thi
 along with access to the onboard computer and the communications system.
 * [[MAS FASA Retro Seat 3]]: The center seat has a number of bespoke spacecraft management controls (docking probe, docking light,
 BPC/LET jettison, CM/SM separation) and the instrumentation used for rendezvous and docking.
+
+# How to Instrument Guides
+
+ASET instruments are advanced.  They can provide a great deal of instrumentation if you know how to configure them and how to read them.  The following are the currently available how-to guides for ASET instruments.
+
+* [[How to ARRT]] - the Altitude / Range-Range Rate instrument can be used for landing as well as docking.
+* [[How to DSKY]] - the ASET Display and Keyboard provides critical orbital and delta-V information.
+* [[How to FDAI]] - the Flight Director / Attitude Indicator is an advanced, configurable NavBall instrument.
+* [[How to X Pointer]] - when used with the ARRT, the X-Pointer can be used to make perfect landings as well as lining up with a targeted docking port.
