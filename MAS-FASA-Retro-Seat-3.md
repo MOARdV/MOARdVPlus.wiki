@@ -75,10 +75,10 @@ The X-PTR ERR flag indicator signals when the adjacent X-PTR instrument is in an
 
 ### ARRT and X-POINTER
 
-The ARRT is on the left side, below the ARRT controls.  For more information on the ARRT, see How To: ARRT.
+The ARRT is on the left side, below the ARRT controls.  For more information on the ARRT, see [[How To ARRT]].
 
 The X-Pointer instrument is adjacent to the ARRT.  For more information on the X-Pointer instrument, see
-How To: X-Pointer.
+[[How To X-Pointer]].
 
 ## Right Column
 
