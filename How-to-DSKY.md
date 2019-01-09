@@ -9,7 +9,7 @@ The upper section of the display consists of three rows of numeric data.  The mi
 ## Upper Display Section
 The upper section has four modes, selected by pressing one of the buttons on the top row.  These modes are:
 
-* ORBIT (displayed above) - displays the vessels Ap (km), Pe (km), and inclination (degrees).
+* ORBIT (displayed above) - displays the vessel's Ap (km), Pe (km), and inclination (degrees).
 
 ![DKSY TGT](http://imageshack.com/a/img922/8265/MAObQC.jpg)
 * TGT - displays a targeted craft's Ap and Pe as well as the relative inclination between the vessel and target.
@@ -18,7 +18,7 @@ The upper section has four modes, selected by pressing one of the buttons on the
 * RNDZ - displays rendezvous information for a targeted craft.  Valid when DSKY is in RNDZ mode and there is no maneuver scheduled.  The top row displays the closest approach distance in meters, the middle row displays the current approach speed in m/s, and the bottom row displays relative inclination.  In addition, the middle section displays a countdown to time of closest approach.
 * RNDZ-MNVR - displays post-maneuver rendezvous information for a targeted craft.  Valid when DSKY is in RNDZ mode and there is an upcoming maneuver node.  The display is effectively the same information as the RNDZ display, except that it displays the values that will result from the maneuver being completed.
 
-* MNVR - todo.
+* MNVR - displays the vessel's Ap (km), Pe (km), and inclination (degrees) after applying the scheduled maneuver.
 
 ## Middle Display Section
 When the DSKY is in ORBIT or TGT, the middle section displays time to Ap, time to Pe, time to AN, time to DN, time to maneuver node, or time to launch, depending on which button is pressed in the middle row of buttons.  When the DSKY is in rendezvous mode, the middle display section shows the time to closest approach.
