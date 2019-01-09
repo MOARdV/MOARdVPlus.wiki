@@ -16,7 +16,7 @@ The MODE selector switch controls which mode the X-Pointer is operating in.
 * DIST: The X-Pointer is in docking distance mode.  It provides the lateral displacement of the craft from its target in meters (as adjusted by the scale selector).
 * GRND: The X-Pointer is in ground velocity.  It provides the lateral and forward velocity of the craft in m/s (as adjusted by the scale selector).
 
-When used with the [ARRT](How to ARRT), this instrument can be used to guide a craft to a stable landing (no lateral velocity), or to rendezvous with a target.
+When used with the ARRT (see [[How to ARRT]]), this instrument can be used to guide a craft to a stable landing (no lateral velocity), or to rendezvous with a target.
 
 ### Scale Selector Switch
 
