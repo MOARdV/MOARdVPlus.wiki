@@ -7,7 +7,7 @@ Flight Director / Attitude Indicator instruments (FDAI #1).
 
 This guide will start on the left side of the workstation and proceed to the right side, going from top to bottom on each column.
 
-![Seat 1](https://imageshack.com/a/img922/1323/aUlS5c.jpg)
+![Seat 1](https://imageshack.com/a/img924/2016/ER5xCo.jpg)
 
 (or see [here](https://imageshack.com/i/pmaUlS5cj))
 
