@@ -70,6 +70,10 @@ on the Stabilization Control panel.  The outer ring displays speeds in m/s, whil
 The gauge goes out of range at 9000 m/s.  When in surface-relative mode, a yellow flag with an 'S' is visible on the left
 side of the gauge.  When in target-relative mode, a red flag with a 'T' is visible.
 
+### Clock / Timer
+
+The clock / timer reports UT on the primary face (compatible with standard 6 hour Kerbal days, or with 24 hour Earth days).  It also contains a timer activated by pressing the TIMER button in the lower-left corner.  While active (red TIMER flag visible in the lower-center of the clock face), the seconds and minutes hands on the two small timer dials will increase.  The timer may be stopped by pressing the TIMER button again.  The timer dials will display the time when it was stopped.  Pressing TIMER a third time will reset the timer to 0.
+
 ### ACTION GROUP Panel
 
 The Action Group panel allows switch of all ten standard action groups.
