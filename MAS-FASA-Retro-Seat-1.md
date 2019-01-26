@@ -19,14 +19,11 @@ This gauge reports the acceleration the command pod is currently experiencing.
 
 ### INTERIOR LIGHT Panel
 
-The Interior Light panel provides rheostat control over the instrumentation backlight (INST. PANEL) and two interior lights (PRIMARY LIGHT
-and CABIN LIGHT).  Press an hold on the left or right side of the knobs to adjust these settings.
+The Interior Light panel provides rheostat control over the instrumentation backlight (INST. PANEL) and two interior lights (SPOT LIGHT and CABIN LIGHT).  Press and hold on the left or right side of the knobs to adjust these settings.
 
 ### REACTION CONTROL Panel
 
-The Reaction Control panel provides controls to enable the RCS system (RCS switch), as well as indicate whether the RCS should
-provide thrust for rotation (ROTATE) and translation (XLATE).  In addition, the Command Module RCS system can be enabled (CM RCS).
-The CM RCS is normally disabled until reentry.
+The Reaction Control panel provides controls to enable the RCS system (RCS switch), as well as indicate whether the RCS should provide thrust for rotation (ROTATE) and translation (XLATE).  In addition, the Command Module RCS system can be enabled (CM RCS).  The CM RCS is normally disabled until reentry.
 
 ## Second Column
 
