@@ -5,7 +5,7 @@ detailed information.  Links to how-to guides for the advanced props are also in
 
 ## MAS FASA RA-01 Command Module
 
-![MAS FASA RA-01](https://imageshack.com/a/img922/1323/aUlS5c.jpg)
+![MAS FASA RA-01](https://imageshack.com/a/img924/2016/ER5xCo.jpg)
 
 The MAS FASA Retro-Apollo CM uses the pod and IVA models from the FASA mod.  The configs are new, designed to make the RA-01 CM a drop-in replacement for the Kane-11-3 Command Pod in CobaltWolf's [Bluedog Design Bureau](https://forum.kerbalspaceprogram.com/index.php?/topic/122020-14x-bluedog-design-bureau-stockalike-saturn-apollo-and-more-v142-i-numbered-this-update-before-ksp-updated-1feb2018/) mod.
 
